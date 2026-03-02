@@ -1,5 +1,5 @@
-# DockerDesktop--
-# 如何自己修改汉化
+# Docker Desktop--CN
+# 汉化说明
 # 安装 Node.js 和 npm
 npm是指node.js里面的\
 https://nodejs.org/zh-cn 
@@ -28,5 +28,13 @@ cd 到解压文件夹名字
 cd ..\
 asar pack 解压的文件夹名字 自定义名字.asar
 
+## 使用方法
+1. 关闭Docker Desktop
+2. 在Docker安装目录找到app.asar文件
+   - Windows下默认为`C:\Program Files\Docker\Docker\frontend\resources`
+   - Macos下默认为`/Applications/Docker.app/Contents/MacOS/Docker Desktop.app/Contents/Resources`
+   - Ubuntu/Debian下默认为`/opt/docker-desktop/resources`
+3. 将自己编好的asar文件改名为app.asar后替换原文件
+
 # 最后
-替换原始app.asar文件，（建议，将原始文件重命名，不要删除）
+建议，将原始文件重命名，不要删除，防止出现意外。
